@@ -1,4 +1,4 @@
-# Recipe 11: Deployment Checklist 🚀
+# Recipe 10: Deployment Checklist 🚀
 
 > Ship your DRF API to production with confidence
 

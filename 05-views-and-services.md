@@ -1054,4 +1054,4 @@ class TestDeleteTask:
 
 ---
 
-**Next Recipe:** [Database Queries →](06-database-queries.md)
+**Next Recipe:** [Contract-First Development →](06-contract-first-development.md)

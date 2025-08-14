@@ -1266,4 +1266,4 @@ def test_task_priority_validation(priority, expected):
 
 ---
 
-**Next Recipe:** [Authentication & Security →](10-authentication.md)
+**Next Recipe:** [Versioning →](09-api-versioning.md)
