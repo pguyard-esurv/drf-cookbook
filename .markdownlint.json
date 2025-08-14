@@ -1,0 +1,126 @@
+{
+  "default": true,
+  "MD001": true,
+  "MD003": {
+    "style": "atx"
+  },
+  "MD004": {
+    "style": "dash"
+  },
+  "MD007": {
+    "indent": 2
+  },
+  "MD009": {
+    "br_spaces": 2
+  },
+  "MD010": true,
+  "MD011": true,
+  "MD012": true,
+  "MD013": {
+    "line_length": 120,
+    "heading_line_length": 80,
+    "code_block_line_length": 120,
+    "tables": false
+  },
+  "MD014": true,
+  "MD018": true,
+  "MD019": true,
+  "MD020": true,
+  "MD021": true,
+  "MD022": false,
+  "MD023": true,
+  "MD024": {
+    "siblings_only": true
+  },
+  "MD025": {
+    "front_matter_title": ""
+  },
+  "MD026": {
+    "punctuation": ".,;:!?"
+  },
+  "MD027": true,
+  "MD028": true,
+  "MD029": {
+    "style": "ordered"
+  },
+  "MD030": {
+    "ul_single": 1,
+    "ol_single": 1,
+    "ul_multi": 1,
+    "ol_multi": 1
+  },
+  "MD031": false,
+  "MD032": false,
+  "MD033": {
+    "allowed_elements": [
+      "br",
+      "sub",
+      "sup",
+      "kbd",
+      "details",
+      "summary"
+    ]
+  },
+  "MD034": true,
+  "MD035": {
+    "style": "---"
+  },
+  "MD036": true,
+  "MD037": true,
+  "MD038": true,
+  "MD039": true,
+  "MD040": {
+    "allowed_languages": [],
+    "language_only": false
+  },
+  "MD041": {
+    "front_matter_title": ""
+  },
+  "MD042": true,
+  "MD043": false,
+  "MD044": {
+    "names": [
+      "JavaScript",
+      "TypeScript",
+      "Django",
+      "REST",
+      "API",
+      "HTTP",
+      "JSON",
+      "YAML",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "GitHub",
+      "OpenAPI",
+      "JWT",
+      "CORS",
+      "CSRF",
+      "SSL",
+      "TLS",
+      "AWS",
+      "S3",
+      "Celery",
+      "Sentry"
+    ],
+    "code_blocks": false,
+    "html_elements": false
+  },
+  "MD045": true,
+  "MD046": {
+    "style": "fenced"
+  },
+  "MD047": false,
+  "MD048": {
+    "style": "backtick"
+  },
+  "MD049": {
+    "style": "underscore"
+  },
+  "MD050": {
+    "style": "asterisk"
+  },
+  "MD051": true,
+  "MD052": true,
+  "MD053": true
+}
